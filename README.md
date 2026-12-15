@@ -1,66 +1,41 @@
-# website
+# quseit-cn-website
 
-# 优趣天下
-北京优趣天下信息技术有限公司（QUSEIT）是一家擅长边缘大模型智能体技术研发的科技企业，致力于为企业客户提供完整智能化服务体系。
+QUSEIT 技能商店官网（静态站点，GitHub Pages 托管，绑定 `www.quseit.cn`）。
 
-## Slogan
-优趣天下 —— 端云一体，智启未来
+- 首页：`index.html` —— 产品定位、平台能力、工作流、适用角色、包形态、CTA
+- 提交指南：`docs.html` —— 从 SKILL.md 技能包到审核、发布与投放的规则说明
+- 三语：简体中文（默认）/ 繁體中文 / English，切换状态存 `localStorage`
+- 样式：`assets/styles.css`（设计令牌对齐 `D:\Workspace\qagent-manager\frontend\src\index.css` 的米黄 + 金体系）
+- 脚本：`assets/site.js`（全部三语文案 + 语言切换、移动端导航、目录高亮、复制代码、入场动效）
+- 品牌图标：`assets/favicon.svg`（复制自 `qagent-manager/frontend/public/favicon.svg`）
+- 部署：`CNAME` → `www.quseit.cn`；`.nojekyll` 跳过 Jekyll 处理
 
-## 技术产品
-优趣天下致力于成为企业"值得信赖的智能化伙伴"，通过AI技术，为企业与开发者的智能化转型提供本源可靠、过程可溯、结果可用的完整产品和服务体系。
+## 本地预览
 
-我们提供从移动端本地引擎（QPython）、云端服务（PGPT）到智能工作流编排（SimaCode）的全栈解决方案，助力客户构建本源可靠、过程可溯、结果可用的智能化未来。
+```bash
+python -m http.server 8080
+# 打开 http://localhost:8080/
+```
 
-### QPython
-价值：全球首创移动端AI & Python编程平台
-网址：https://www.qpython.com.cn
-QPython是全球首个在移动端运行Python的安卓应用，现已发展为首个支持在手机端本地运行DeepSeek、Gemma、Llama等主流大语言模型的移动平台。结合自研的思码AI编排工作流框架，为企业提供移动端AI自动化解决方案，让AI触手可及。
+也可以直接用浏览器打开 `index.html`。
 
-### PGPT
-价值：开箱即用的企业级AI云平台
-网址：https://user.pgpt.cloud
-PGPT是一站式生成式AI云服务平台，为开发者和企业提供LLM接口、AI对话、多智能体工作流等完整AI能力。一个账号即可访问多种AI服务，快速集成到企业应用中，让AI开发变得简单高效。
+## 上线前需要替换的占位链接
 
-### 思码 (SimaCode)
-价值：AI智能工作流编排引擎
-网址：https://simacode.quseit.com
-思码是基于Python的现代AI工作流编排框架，具备智能推理与行动（ReAct）机制。为企业提供强大的工作流集成和自动化能力，帮助构建智能化的业务流程解决方案。
+所有 CTA（申请开通 / 登录 / 获取 AI+Dev Desktop）目前为 `href="#"` 并带 `data-link` 标记，点击不会跳转。上线时在 `index.html` 与 `docs.html` 中把对应 `data-link` 的 `href` 换成真实地址即可：
 
-## 解决方案
+| `data-link` | 位置 | 指向 |
+|-|-|-|
+| `apply` | 顶栏、首屏、机构面板、底部 CTA、指南页底部 CTA、页脚 | 机构开通 / 申请入口 |
+| `login` | 页脚 | 登录页 |
+| `desktop` | 页脚 | AI+Dev Desktop 下载页 |
 
-通过融合移动端本地AI（QPython）、弹性云服务（PGPT）与智能体工作流（SimaCode），我们为企业与开发者提供了一个跨越终端与云端的高效、私有、低成本的智能算力网络，助力下一代“智能体（Agent）”应用的诞生与部署。
+## 修改文案
 
-### AI+教育解决方案
+文案集中写在 `assets/site.js` 顶部的 `I18N` 对象里，按 `zh-CN` / `zh-TW` / `en` 三个字典平铺 key。HTML 里用 `data-i18n="key"`（纯文本）、`data-i18n-html="key"`（含 `<strong>` 等标记）、`data-i18n-content="key"`（meta content）、`data-i18n-aria="key"`（aria-label）挂接。
 
-通过AI技术革新传统教育模式，提升教学效率和学习体验：
-- 互动课堂生成 - 减少70%课件制作时间
-- 专业课程生成 - 标准化课程开发流程
-- 成绩智能测评 - 实时学情分析反馈
+新增 key 时，三个字典都要补，否则非默认语言下会回退到 `zh-CN` 字典或保留 HTML 里的默认文本。
 
-### AI+RPA解决方案
+## 内容依据
 
-为企业打造智能化工作流，释放人力资源价值：
-- 人力资源AIAgent - 提升50%简历筛选效率
-- 研发测试AIAgent - 降低80%重复性测试工作
-- 电商专员AIAgent - 24/7无间断客户服务
-
-## 合伙人
-
-### River Yan
-北京优趣天下创始人CTO
-photo: assets/yhc.png
-
-20年互联网软件行业经验，专注移动AI技术创新。QPython创始人，全球首个移动端Python运行环境的开拓者。前Zynga高级工程师，前绿盟科技产品经理，在AI+移动端融合领域具有深厚技术积累。
-
-### Chifeng Qu
-北京优趣天下共同创始人COO
-photo: assets/qcf.png
-
-资深系统架构专家，专注云端AI服务架构设计。Exmail开源邮件系统创始人，前Zynga中国首席工程师。在大规模分布式系统和云服务运维方面拥有丰富经验，为企业级AI应用提供稳定可靠的技术保障。
-
-## 联系和反馈
-公司名称：北京优趣天下信息技术有限公司
-公司官网：https://www.quseit.com
-公司GitHub：https://github.com/QUSEIT
-联系人：ceo[AT]quseit.com
-
+页面中的能力、流程与规则描述均取自 `D:\Workspace\qagent-manager` 仓库（`docs/mvp-scope.md`、`docs/issues/T08`、`docs/issues/T11`、`frontend/src/locales/*`）：
+技能包 ≤ 50MB（解压后 ≤ 500MB）、SKILL.md frontmatter 字段规则、提交三步直传与 sha256 校验、自审拦截与驳回备注、PUBLISHED 后版本严格递增、官方技能库发布为当前版本快照、投放范围 tag（企业 / 教育 / 开发者）、DSH 插件与 QBuilder 扩展包形态。未引入仓库中不存在的指标、价格或客户案例。

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN" data-locale="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.docs.title">提交技能指南 · QUSEIT 技能商店</title>
+  <meta name="description" content="从准备 SKILL.md 技能包到通过审核、发布与投放，说明每一步的规则与常见问题。" data-i18n-content="meta.docs.desc">
+  <meta name="theme-color" content="#fefcf7">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="提交技能指南 · QUSEIT 技能商店" data-i18n-content="meta.docs.title">
+  <meta property="og:description" content="从准备 SKILL.md 技能包到通过审核、发布与投放，说明每一步的规则与常见问题。" data-i18n-content="meta.docs.desc">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="QUSEIT 技能商店">
+        <img src="assets/favicon.svg" alt="" width="28" height="28">
+        <span class="brand-name" data-i18n="brand.name">QUSEIT 技能商店</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单" data-i18n-aria="common.openMenu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="index.html#capabilities" data-i18n="nav.capabilities">平台能力</a>
+        <a href="index.html#flow" data-i18n="nav.flow">工作流</a>
+        <a href="index.html#audiences" data-i18n="nav.audiences">适用角色</a>
+        <a href="index.html#packages" data-i18n="nav.packages">包形态</a>
+        <a href="docs.html" aria-current="page" data-i18n="nav.guide">提交指南</a>
+        <div class="lang-switch" role="group" aria-label="语言 / Language">
+          <button type="button" data-lang="zh-CN" aria-pressed="true" aria-label="简体中文">简</button>
+          <button type="button" data-lang="zh-TW" aria-pressed="false" aria-label="繁體中文">繁</button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <a class="btn btn-primary btn-nav" href="#" data-link="apply" data-i18n="common.requestAccess">申请开通</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="docs-hero">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="docs.eyebrow">提交指南</p>
+        <h1 data-i18n="docs.title">把一项技能交给 QUSEIT 技能商店。</h1>
+        <p class="lead" data-i18n="docs.lead">从准备 SKILL.md 到通过审核、发布与投放，这一页说明每一步的规则与常见问题。</p>
+      </div>
+    </section>
+
+    <div class="wrap docs-layout">
+      <aside class="docs-toc" aria-label="本页目录">
+        <p class="toc-title" data-i18n="docs.tocTitle">本页目录</p>
+        <ol>
+          <li><a href="#before" data-i18n="docs.s1">开始之前</a></li>
+          <li><a href="#package" data-i18n="docs.s2">准备技能包</a></li>
+          <li><a href="#metadata" data-i18n="docs.s3">填写元数据</a></li>
+          <li><a href="#submit" data-i18n="docs.s4">提交与审核</a></li>
+          <li><a href="#versions" data-i18n="docs.s5">版本与投放</a></li>
+          <li><a href="#faq" data-i18n="docs.s6">常见问题</a></li>
+        </ol>
+        <a class="toc-back" href="index.html" data-i18n="docs.backHome">← 返回首页</a>
+      </aside>
+
+      <div class="docs-main">
+        <!-- 1 -->
+        <section class="doc-section" id="before" data-reveal>
+          <h2><span class="num">01</span><span data-i18n="docs.s1">开始之前</span></h2>
+          <p data-i18n="docs.s1.p1">技能与插件都在管理后台的「提交」入口上传，上传后进入所在机构的审核队列。审核由机构管理员或独立审核员完成——提交人不能审核自己提交的技能。</p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <p class="pillar-tag">01</p>
+              <h3 data-i18n="docs.s1.k1t">技能包</h3>
+              <p data-i18n="docs.s1.k1d">.zip，单包不超过 50MB，解压后不超过 500MB。</p>
+            </div>
+            <div class="pillar">
+              <p class="pillar-tag">02</p>
+              <h3 data-i18n="docs.s1.k2t">清单文件</h3>
+              <p data-i18n="docs.s1.k2d">技能包顶层需含 SKILL.md；插件包需含 package.json（声明 dsh.bundle）或 plugin.json / extension.json。</p>
+            </div>
+            <div class="pillar">
+              <p class="pillar-tag">03</p>
+              <h3 data-i18n="docs.s1.k3t">提交前可改</h3>
+              <p data-i18n="docs.s1.k3d">表单自动读取清单，提交前可修改名称、分类、触发词；提交后以表单内容为准，包本身不被改写。</p>
+            </div>
+          </div>
+
+          <div class="callout">
+            <span class="callout-label" data-i18n="docs.s1.calloutLabel">提示</span>
+            <p data-i18n="docs.s1.callout">机构成员可以从 AI+Dev Desktop 或管理后台提交技能。审核通过后，技能进入本机构技能库；管理员启用后，成员即可在桌面端安装。</p>
+          </div>
+        </section>
+
+        <!-- 2 -->
+        <section class="doc-section" id="package" data-reveal>
+          <h2><span class="num">02</span><span data-i18n="docs.s2">准备技能包</span></h2>
+          <p data-i18n="docs.s2.p1">一个技能包就是一份 SKILL.md 及其配套文件。直接压缩 SKILL.md 所在目录，或连同外层文件夹一起压缩都可以——服务端会自动剥离外层目录，并丢弃 __MACOSX、.DS_Store 等打包噪音。</p>
+
+          <div class="codeblock">
+            <div class="codeblock-bar">
+              <span data-i18n="docs.s2.treeLabel">目录结构</span>
+            </div>
+            <pre><code id="code-tree">my-skill/
+├── SKILL.md
+└── references/
+    └── checklist.md</code></pre>
+          </div>
+
+          <h3 data-i18n="docs.s2.h3">SKILL.md 示例</h3>
+          <div class="codeblock">
+            <div class="codeblock-bar">
+              <span>SKILL.md</span>
+              <button class="copy-btn" type="button" data-copy-target="code-skill-md" data-i18n="common.copy">复制</button>
+            </div>
+            <pre><code id="code-skill-md" data-i18n="docs.s2.yaml">---
+name: 招投标要点提取
+description: 从招标文件中提取关键条款、时间节点与响应要求。
+triggers: [招投标, 投标, 标书]
+category: office
+version: 1.0.0
+author: 张三
+tags: [招投标, 摘要]
+---
+
+正文：用 Markdown 写清适用场景、步骤与输出格式。</code></pre>
+          </div>
+
+          <p data-i18n="docs.s2.p2">SKILL.md 由 YAML frontmatter 与随后的 Markdown 正文组成。name 与 description 必填且必须可读；frontmatter 的语法问题会以提示列出，交审核员确认。</p>
+
+          <div class="callout">
+            <span class="callout-label" data-i18n="docs.s2.calloutLabel">打包建议</span>
+            <p data-i18n="docs.s2.callout">只有损坏的压缩包、剥离外层目录后仍缺 SKILL.md、或读不出 name 与 description 才会被直接拦截。可执行文件、符号链接、大小写路径冲突等其余问题以提示形式交审核员确认。</p>
+          </div>
+        </section>
+
+        <!-- 3 -->
+        <section class="doc-section" id="metadata" data-reveal>
+          <h2><span class="num">03</span><span data-i18n="docs.s3">填写元数据</span></h2>
+          <p data-i18n="docs.s3.p1">提交技能时，表单会读取 SKILL.md 的 frontmatter 并填入对应字段。下表是各字段的规则。</p>
+
+          <div class="table-wrap">
+            <table class="doc-table">
+              <thead>
+                <tr>
+                  <th data-i18n="docs.s3.thField">字段</th>
+                  <th data-i18n="docs.s3.thReq">必填</th>
+                  <th data-i18n="docs.s3.thNote">说明</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>name</code></td>
+                  <td><span class="req-yes" data-i18n="docs.s3.reqYes">必填</span></td>
+                  <td data-i18n="docs.s3.r1n">技能名称，非空字符串。</td>
+                </tr>
+                <tr>
+                  <td><code>description</code></td>
+                  <td><span class="req-yes" data-i18n="docs.s3.reqYes">必填</span></td>
+                  <td data-i18n="docs.s3.r2n">一句话说明技能用途，非空字符串。</td>
+                </tr>
+                <tr>
+                  <td><code>triggers</code></td>
+                  <td data-i18n="docs.s3.reqNo">可选</td>
+                  <td data-i18n="docs.s3.r3n">触发词数组，用于检索与展示；缺失或为空不影响使用。</td>
+                </tr>
+                <tr>
+                  <td><code>category</code></td>
+                  <td data-i18n="docs.s3.reqNo">可选</td>
+                  <td data-i18n="docs.s3.r4n">分类 key，内置 legal / finance / education / office / general；缺失时归入「未分类」。</td>
+                </tr>
+                <tr>
+                  <td><code>version</code></td>
+                  <td data-i18n="docs.s3.reqNo">可选</td>
+                  <td data-i18n="docs.s3.r5n">版本号，缺省 0.0.0；已发布后发新版必须严格高于线上版本。</td>
+                </tr>
+                <tr>
+                  <td><code>author</code></td>
+                  <td data-i18n="docs.s3.reqNo">可选</td>
+                  <td data-i18n="docs.s3.r6n">作者署名，缺省为当前账号姓名。</td>
+                </tr>
+                <tr>
+                  <td><code>tags</code></td>
+                  <td data-i18n="docs.s3.reqNo">可选</td>
+                  <td data-i18n="docs.s3.r7n">标签数组，用于说明与检索展示。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p data-i18n="docs.s3.p2">提交页还会要求一个技能标识（slug）：由名称自动生成，可修改，创建后不可更改。</p>
+          <p data-i18n="docs.s3.p3">可选上传 Logo（PNG / JPEG / WebP，最大 512KB）。表单里修改的内容以提交时为准，技能包本身不会被改写。</p>
+
+          <div class="callout">
+            <span class="callout-label" data-i18n="docs.s3.calloutLabel">分类</span>
+            <p data-i18n="docs.s3.callout">内置分类为法务、财务、教育、办公、通用。机构管理员可以在后台新增、改名或删除自定义分类；删除分类不会删除技能，只会把它们显示为「未分类」。</p>
+          </div>
+        </section>
+
+        <!-- 4 -->
+        <section class="doc-section" id="submit" data-reveal>
+          <h2><span class="num">04</span><span data-i18n="docs.s4">提交与审核</span></h2>
+          <p data-i18n="docs.s4.p1">在机构管理后台打开「提交技能」（插件走「提交插件」），按以下步骤完成一次提交。</p>
+          <ol class="steps">
+            <li data-i18n-html="docs.s4.step1"><strong>选择技能包。</strong>选择 .zip 后，页面读取 SKILL.md、计算本地 sha256，并把名称、简介、分类、触发词填入表单。</li>
+            <li data-i18n-html="docs.s4.step2"><strong>上传与校验。</strong>文件分三步直传对象存储（申请上传 → 上传 → 确认），服务端比对 sha256 并检查包结构；校验和与本地不一致会被拒绝。</li>
+            <li data-i18n-html="docs.s4.step3"><strong>补充信息并提交审核。</strong>确认名称、分类、触发词、作者与单位。提交后技能进入审核队列，状态显示为待审核。</li>
+            <li data-i18n-html="docs.s4.step4"><strong>查看审核结果。</strong>通过即发布到机构技能库；被驳回时在提交页展示审核意见，修改技能包后重新上传，覆盖当前草稿版本并再次入队。</li>
+          </ol>
+          <div class="callout">
+            <span class="callout-label" data-i18n="docs.s4.calloutLabel">审核规则</span>
+            <p data-i18n="docs.s4.callout">提交人不能审核自己的技能；驳回必须填写审核意见。审核通过后，技能出现在本机构技能库，成员可在 AI+Dev Desktop 中安装使用。</p>
+          </div>
+        </section>
+
+        <!-- 5 -->
+        <section class="doc-section" id="versions" data-reveal>
+          <h2><span class="num">05</span><span data-i18n="docs.s5">版本与投放</span></h2>
+          <p data-i18n="docs.s5.p1">技能的版本由 SKILL.md 的 version 决定（缺省 0.0.0）。草稿阶段和驳回后的重传都会覆盖当前版本；一旦发布，后续提交的新版本号必须严格高于当前线上版本，例如 1.0.0 → 1.0.1 或 1.1.0。</p>
+
+          <h3 data-i18n="docs.s5.h3a">发布到官方技能库</h3>
+          <p data-i18n="docs.s5.p2">被平台授权的机构可由机构管理员把已发布技能发布到官方技能库，并勾选投放范围：企业、教育、开发者。发布的是当前已发布版本的一份快照——之后本机构的改动不会自动同步，需要重新发布更新快照。</p>
+          <p data-i18n="docs.s5.p3">投放范围决定哪些机构能在技能市场看到该技能：机构的可见范围与技能的投放范围取交集。撤回由平台管理员操作，撤回后技能立即从各机构技能市场消失，已安装的成员不受影响。</p>
+
+          <h3 data-i18n="docs.s5.h3b">机构启用</h3>
+          <p data-i18n="docs.s5.p4">机构管理员在「技能市场」启用官方技能后，本机构成员即可在 AI+Dev Desktop 安装；关闭启用只阻止新安装，已安装的成员仍可继续使用。安装时由桌面端校验版本包的 sha256。</p>
+
+          <div class="callout">
+            <span class="callout-label" data-i18n="docs.s5.calloutLabel">版本规则</span>
+            <p data-i18n="docs.s5.callout">版本号建议使用三段式 semver（如 1.2.0）。格式不合法时会按 0.0.0 处理并给出提示，因此不要依赖非法版本号区分发布。</p>
+          </div>
+        </section>
+
+        <!-- 6 -->
+        <section class="doc-section" id="faq" data-reveal>
+          <h2><span class="num">06</span><span data-i18n="docs.s6">常见问题</span></h2>
+          <div class="faq">
+            <details>
+              <summary data-i18n="docs.s6.q1">压缩包需要套一层文件夹吗？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a1">不需要刻意处理。顶层直接放 SKILL.md，或连同外层文件夹一起压缩都可以，服务端会自动剥离外层目录。</p>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="docs.s6.q2">可以附带参考文件和辅助脚本吗？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a2">可以。包内可以带参考文档、模板或脚本；含可执行 / 二进制文件时系统只做提示并交审核员确认，不会直接拦截。但损坏的压缩包、缺少 SKILL.md，以及读不出 name 或 description 会被直接拒绝。</p>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="docs.s6.q3">triggers 是必填的吗？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a3">不是。triggers 缺失或为空不影响技能使用；它主要用于平台侧检索与展示，格式不合规的部分会被忽略或提示。</p>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="docs.s6.q4">提交后被驳回了怎么办？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a4">在提交页查看审核意见，按意见修改技能包，重新上传并提交。重传会覆盖当前草稿版本并再次进入审核队列。</p>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="docs.s6.q5">已发布的技能可以直接覆盖更新吗？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a5">不可以。已发布后，新版本号必须严格高于线上版本；草稿和驳回后的版本可以直接重传覆盖。</p>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="docs.s6.q6">谁可以审核我的技能？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a6">机构管理员或具备审核员角色的成员。提交人不能审核自己提交的技能。</p>
+              </div>
+            </details>
+            <details>
+              <summary data-i18n="docs.s6.q7">技能和插件有什么区别？</summary>
+              <div class="faq-body">
+                <p data-i18n="docs.s6.a7">技能是单一的 SKILL.md 包；插件是组合包（DSH 插件或 QBuilder 扩展），可以包含多个技能与 MCP 服务，通过桌面端安装并在 DSH 宿主中加载。</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <div class="docs-cta" data-reveal>
+          <div>
+            <h3 data-i18n="docs.cta.title">准备好了？</h3>
+            <p data-i18n="docs.cta.desc">在提交页上传技能包，系统会自动读取 SKILL.md 并引导你完成填写。</p>
+          </div>
+          <a class="btn btn-primary" href="#" data-link="apply">
+            <span data-i18n="docs.cta.btn">申请机构开通</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="QUSEIT 技能商店">
+            <img src="assets/favicon.svg" alt="" width="28" height="28">
+            <span class="brand-name" data-i18n="brand.name">QUSEIT 技能商店</span>
+          </a>
+          <p data-i18n="footer.about">面向机构的多租户智能体技能平台。自建提交、审核发布、官方策展、桌面端安装。</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.colSite">站点</h4>
+          <a href="index.html#capabilities" data-i18n="nav.capabilities">平台能力</a>
+          <a href="index.html#flow" data-i18n="nav.flow">工作流</a>
+          <a href="index.html#audiences" data-i18n="nav.audiences">适用角色</a>
+          <a href="docs.html" data-i18n="nav.guide">提交指南</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.colEntry">入口</h4>
+          <a href="#" data-link="apply" data-i18n="common.requestAccess">申请开通</a>
+          <a href="#" data-link="login" data-i18n="footer.linkLogin">登录</a>
+          <a href="#" data-link="desktop" data-i18n="footer.linkDesktop">获取 AI+Dev Desktop</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 QUSEIT 优趣天下</span>
+        <span class="mono">www.quseit.cn</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
