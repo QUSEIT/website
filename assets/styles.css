@@ -1132,6 +1132,24 @@ p {
   color: var(--ink-3);
 }
 
+.footer-meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+}
+
+.footer-bottom a {
+  color: var(--ink-3);
+  transition: color 0.15s ease;
+}
+
+.footer-bottom a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- 入场动效（由 JS 挂载，无 JS 时内容直接可见） ---------- */
 
 .reveal {
