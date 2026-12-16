@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.home.title">QUSEIT 技能商店 · 机构智能体技能平台</title>
-  <meta name="description" content="QUSEIT 技能商店是面向机构的多租户智能体技能平台：自建技能提交、审核、发布，官方技能按范围投放，成员在 AI+Dev Desktop 中安装使用。" data-i18n-content="meta.home.desc">
+  <title data-i18n="meta.home.title">QUSEIT SKILLHUB · 开源智能体技能商店</title>
+  <meta name="description" content="QUSEIT SKILLHUB（QUSEIT 技能商店）是开源的企业级智能体技能资产管理后端，帮助团队与机构自建非公开的技能商店。" data-i18n-content="meta.home.desc">
   <meta name="theme-color" content="#fefcf7">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="QUSEIT 技能商店 · 机构智能体技能平台" data-i18n-content="meta.home.title">
-  <meta property="og:description" content="自建技能提交、审核、发布，官方技能按范围投放，成员在 AI+Dev Desktop 中安装使用。" data-i18n-content="meta.home.desc">
+  <meta property="og:title" content="QUSEIT SKILLHUB · 开源智能体技能商店" data-i18n-content="meta.home.title">
+  <meta property="og:description" content="开源的企业级智能体技能资产管理后端，帮助团队与机构自建非公开的技能商店。" data-i18n-content="meta.home.desc">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <script defer src="assets/site.js"></script>
@@ -26,17 +26,17 @@
       </button>
 
       <nav class="site-nav" id="site-nav" aria-label="主导航">
-        <a href="#capabilities" data-i18n="nav.capabilities">平台能力</a>
+        <a href="#capabilities" data-i18n="nav.capabilities">它能做什么</a>
         <a href="#flow" data-i18n="nav.flow">工作流</a>
-        <a href="#audiences" data-i18n="nav.audiences">适用角色</a>
-        <a href="#packages" data-i18n="nav.packages">包形态</a>
-        <a href="docs.html" data-i18n="nav.guide">提交指南</a>
+        <a href="#agents" data-i18n="nav.agents">智能体适配</a>
+        <a href="#build" data-i18n="nav.build">开源与路线</a>
+        <a href="docs.html" data-i18n="nav.guide">指南</a>
         <div class="lang-switch" role="group" aria-label="语言 / Language">
           <button type="button" data-lang="zh-CN" aria-pressed="true" aria-label="简体中文">简</button>
           <button type="button" data-lang="zh-TW" aria-pressed="false" aria-label="繁體中文">繁</button>
           <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
         </div>
-        <a class="btn btn-primary btn-nav" href="#" data-link="apply" data-i18n="common.requestAccess">申请开通</a>
+        <a class="btn btn-primary btn-nav" href="#get" data-i18n="nav.get">获取与部署</a>
       </nav>
     </div>
   </header>
@@ -46,32 +46,32 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="hero.eyebrow">QUSEIT 技能商店 · 智能体技能平台</p>
-          <h1 data-i18n="hero.title">让机构的智能体技能，被审核、被分发、被用起来。</h1>
-          <p class="lead" data-i18n="hero.lead">QUSEIT 技能商店是面向机构的多租户智能体技能平台：自建技能提交、审核、发布，官方技能按范围投放，管理员一键启用，成员在 AI+Dev Desktop 里安装使用。</p>
+          <p class="eyebrow" data-i18n="hero.eyebrow">开源项目 · QUSEIT SKILLHUB</p>
+          <h1 data-i18n-html="hero.title">企业自主掌控的智能体技能市场</h1>
+          <p class="lead" data-i18n-html="hero.lead">QUSEIT SKILLHUB（QUSEIT 技能商店）是开源的企业级智能体技能资产管理后端，用于集中管理团队的智能体技能；现已支持 <span class="hl">DeepSeek Harness</span>，可部署为团队或机构自有的内部技能商店。</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#" data-link="apply">
-              <span data-i18n="hero.ctaPrimary">申请机构开通</span>
+            <a class="btn btn-primary" href="#get">
+              <span data-i18n="hero.ctaPrimary">获取与部署</span>
               <span class="arrow" aria-hidden="true">→</span>
             </a>
             <a class="btn btn-ghost" href="docs.html">
-              <span data-i18n="hero.ctaSecondary">阅读提交指南</span>
+              <span data-i18n="hero.ctaSecondary">阅读部署与提交指南</span>
               <span class="arrow" aria-hidden="true">→</span>
             </a>
           </div>
           <p class="hero-note">
-            <span data-i18n="hero.note1">多租户隔离</span>
-            <span data-i18n="hero.note2">审核发布</span>
-            <span data-i18n="hero.note3">桌面端安装校验</span>
+            <span data-i18n="hero.note1">开源 · 可自行部署</span>
+            <span data-i18n="hero.note2">三类角色与审核流程</span>
+            <span data-i18n="hero.note3">源码与路线公开</span>
           </p>
         </div>
 
         <div class="hero-visual">
-          <div class="mock-window" role="img" aria-label="机构技能市场界面示意：列出官方策展与自建技能及其启用状态">
+          <div class="mock-window" role="img" aria-label="智能体技能库界面示意：列出机构自建技能及其发布状态">
             <div class="mock-bar">
               <span class="mock-title">
                 <img src="assets/favicon.svg" alt="" width="16" height="16">
-                <span data-i18n="mock.title">机构技能市场</span>
+                <span data-i18n="mock.title">技能库</span>
               </span>
               <span class="mock-role" data-i18n="mock.role">管理员视图</span>
             </div>
@@ -97,32 +97,32 @@
                   <span class="mock-glyph" data-i18n="mock.g2">法</span>
                   <div class="mock-info">
                     <p class="mock-name" data-i18n="mock.s2name">合同条款审阅</p>
-                    <p class="mock-meta" data-i18n="mock.s2meta">官方策展 · 法务</p>
+                    <p class="mock-meta" data-i18n="mock.s2meta">自建 · 法务 · v1.1.0</p>
                   </div>
-                  <span class="badge badge-info" data-i18n="mock.s2state">已启用</span>
+                  <span class="badge badge-ok" data-i18n="mock.s2state">已发布</span>
                 </li>
                 <li class="mock-row">
                   <span class="mock-glyph" data-i18n="mock.g3">财</span>
                   <div class="mock-info">
                     <p class="mock-name" data-i18n="mock.s3name">月度经营分析简报</p>
-                    <p class="mock-meta" data-i18n="mock.s3meta">官方策展 · 财务</p>
+                    <p class="mock-meta" data-i18n="mock.s3meta">自建 · 财务 · v0.9.0</p>
                   </div>
-                  <span class="badge badge-muted" data-i18n="mock.s3state">可启用</span>
+                  <span class="badge badge-ok" data-i18n="mock.s3state">已发布</span>
                 </li>
                 <li class="mock-row">
                   <span class="mock-glyph" data-i18n="mock.g4">通</span>
                   <div class="mock-info">
-                    <p class="mock-name" data-i18n="mock.s4name">油井生产动态分析</p>
-                    <p class="mock-meta" data-i18n="mock.s4meta">自建 · 通用 · 审核中</p>
+                    <p class="mock-name" data-i18n="mock.s4name">客户工单归类</p>
+                    <p class="mock-meta" data-i18n="mock.s4meta">自建 · 通用 · v0.4.0</p>
                   </div>
-                  <span class="badge badge-warn" data-i18n="mock.s4state">审核中</span>
+                  <span class="badge badge-ok" data-i18n="mock.s4state">已发布</span>
                 </li>
               </ul>
             </div>
           </div>
           <div class="mock-float" aria-hidden="true">
             <p class="float-eyebrow" data-i18n="mock.queueTag">待审队列</p>
-            <p class="float-name" data-i18n="mock.queueName">招投标要点提取</p>
+            <p class="float-name" data-i18n="mock.queueName">会议纪要整理</p>
             <div class="float-actions">
               <span class="float-btn float-approve" data-i18n="mock.approve">通过</span>
               <span class="float-btn" data-i18n="mock.reject">驳回</span>
@@ -133,28 +133,35 @@
       </div>
     </section>
 
-    <!-- 平台能力 -->
-    <section class="facts" id="capabilities" aria-label="平台能力">
-      <div class="wrap facts-grid">
-        <div class="fact" data-reveal>
-          <span class="fact-no">01</span>
-          <h3 data-i18n="facts.1t">多租户隔离</h3>
-          <p data-i18n="facts.1d">租户上下文叠加数据库行级安全，机构之间的数据互不可见。</p>
-        </div>
-        <div class="fact" data-reveal>
-          <span class="fact-no">02</span>
-          <h3 data-i18n="facts.2t">角色分权</h3>
-          <p data-i18n="facts.2d">机构管理员、审核员、成员各司其职，菜单与操作按角色收敛。</p>
-        </div>
-        <div class="fact" data-reveal>
-          <span class="fact-no">03</span>
-          <h3 data-i18n="facts.3t">审核与留痕</h3>
-          <p data-i18n="facts.3d">不能审核自己提交的技能；驳回必须写明意见；关键操作写入只增审计流水。</p>
-        </div>
-        <div class="fact" data-reveal>
-          <span class="fact-no">04</span>
-          <h3 data-i18n="facts.4t">完整性校验</h3>
-          <p data-i18n="facts.4d">上传时比对 sha256，桌面端安装时再校验一次版本包。</p>
+    <!-- 它能做什么 -->
+    <section class="facts" id="capabilities">
+      <div class="wrap">
+        <header class="sec-head facts-head" data-reveal>
+          <p class="eyebrow" data-i18n="facts.eyebrow">它能做什么</p>
+          <h2 data-i18n="facts.title">一套后端，集中管理团队的技能资产。</h2>
+          <p class="sec-desc" data-i18n="facts.desc">QUSEIT SKILLHUB 将技能资产的提交、审核、发布与使用集中在同一系统内，部署在团队自有环境中。</p>
+        </header>
+        <div class="facts-grid">
+          <div class="fact" data-reveal>
+            <span class="fact-no">01</span>
+            <h3 data-i18n="facts.1t">技能资产管理</h3>
+            <p data-i18n="facts.1d">集中管理团队或机构的智能体技能：草稿、审核、发布与版本，全生命周期有据可查。</p>
+          </div>
+          <div class="fact" data-reveal>
+            <span class="fact-no">02</span>
+            <h3 data-i18n="facts.2t">角色与权限</h3>
+            <p data-i18n="facts.2d">管理员、审核员、成员三类角色分工明确，覆盖提交、审核与发布各环节。</p>
+          </div>
+          <div class="fact" data-reveal>
+            <span class="fact-no">03</span>
+            <h3 data-i18n="facts.3t">智能体适配</h3>
+            <p data-i18n="facts.3d">现已支持 DeepSeek Harness，通过 dsh-bundle-qbuilder 插件接入技能商店。</p>
+          </div>
+          <div class="fact" data-reveal>
+            <span class="fact-no">04</span>
+            <h3 data-i18n="facts.4t">单实例单机构</h3>
+            <p data-i18n="facts.4d">一套部署服务一个团队或机构；不包含多机构流程与订阅管理。</p>
+          </div>
         </div>
       </div>
     </section>
@@ -164,8 +171,8 @@
       <div class="wrap">
         <header class="sec-head" data-reveal>
           <p class="eyebrow" data-i18n="flow.eyebrow">工作流</p>
-          <h2 data-i18n="flow.title">四个环节，一条链路。</h2>
-          <p class="sec-desc" data-i18n="flow.desc">从作者打包到成员在桌面端用上，技能始终走同一条提交、审核与分发路径。</p>
+          <h2 data-i18n="flow.title">从提交到桌面端使用的四个环节。</h2>
+          <p class="sec-desc" data-i18n="flow.desc">从作者打包到成员在桌面端用上，覆盖提交、审核与发布的完整流程。</p>
         </header>
         <ol class="flow">
           <li class="flow-step" data-reveal>
@@ -182,146 +189,137 @@
           </li>
           <li class="flow-step" data-reveal>
             <span class="flow-no">03</span>
-            <h3 data-i18n="flow.3t">发布与投放</h3>
-            <p data-i18n="flow.3d">审核通过即发布到机构技能库。被授权的机构可把已发布技能报到官方技能库，并按企业、教育、开发者选择投放范围。</p>
-            <span class="flow-meta" data-i18n="flow.3m">官方技能库 · 投放范围</span>
+            <h3 data-i18n="flow.3t">发布与版本</h3>
+            <p data-i18n="flow.3d">审核通过即发布到本机构技能库；之后每次升级都以新的版本号发布。</p>
+            <span class="flow-meta" data-i18n="flow.3m">技能库 · 版本严格递增</span>
           </li>
           <li class="flow-step" data-reveal>
             <span class="flow-no">04</span>
-            <h3 data-i18n="flow.4t">启用与安装</h3>
-            <p data-i18n="flow.4d">机构管理员在技能市场里启用官方技能；成员用同一机构账号登录 AI+Dev Desktop，即可安装并离线使用已启用的技能。</p>
-            <span class="flow-meta" data-i18n="flow.4m">AI+Dev Desktop · 启用即用</span>
+            <h3 data-i18n="flow.4t">桌面端使用</h3>
+            <p data-i18n="flow.4d">成员使用同一账号登录 AI+Dev Desktop，即可安装并使用本机构已发布的技能。</p>
+            <span class="flow-meta" data-i18n="flow.4m">AI+Dev Desktop · 安装使用</span>
           </li>
         </ol>
         <p class="flow-foot" data-reveal>
           <a class="text-link" href="docs.html">
-            <span data-i18n="flow.more">查看完整提交规范</span>
+            <span data-i18n="flow.more">查看完整指南</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </p>
       </div>
     </section>
 
-    <!-- 适用角色 -->
-    <section class="section audience" id="audiences">
+    <!-- 智能体适配 -->
+    <section class="section agents-section" id="agents">
       <div class="wrap">
         <header class="sec-head" data-reveal>
-          <p class="eyebrow" data-i18n="aud.eyebrow">适用角色</p>
-          <h2 data-i18n="aud.title">一边是治理，一边是创造。</h2>
-          <p class="sec-desc" data-i18n="aud.desc">机构需要可控的技能资产，作者希望经验被复用。QUSEIT 技能商店把两边接在同一条审核链路上。</p>
+          <p class="eyebrow" data-i18n="agents.eyebrow">智能体适配</p>
+          <h2 data-i18n="agents.title">在 DeepSeek Harness 中接入技能商店。</h2>
+          <p class="sec-desc" data-i18n="agents.desc">在 DeepSeek Harness 上安装 dsh-bundle-qbuilder 插件，即可连接 QUSEIT SKILLHUB：提交技能、浏览技能库，并在桌面端安装使用。</p>
         </header>
-
-        <div class="aud-grid">
-          <article class="aud-panel aud-org" data-reveal>
-            <p class="aud-tag" data-i18n="aud.org.tag">面向机构</p>
-            <h3 data-i18n="aud.org.title">把技能资产管起来</h3>
-            <ul class="aud-list">
-              <li data-i18n-html="aud.org.i1"><strong>自建技能库</strong> —— 起草、提交、审核、发布全生命周期留痕，版本与文件清单可查。</li>
-              <li data-i18n-html="aud.org.i2"><strong>官方技能市场</strong> —— 平台策展的技能按投放范围开放给机构，管理员一键启用或关闭。</li>
-              <li data-i18n-html="aud.org.i3"><strong>成员与权限</strong> —— 管理员、审核员、成员分权；通过邀请链接或机构码加入，邀请链接 7 天内有效。</li>
-              <li data-i18n-html="aud.org.i4"><strong>订阅与审计</strong> —— 席位按人头计算，订阅状态可控；关键操作写入只增审计流水。</li>
+        <div class="agents-panel" data-reveal>
+          <div class="agents-panel-main">
+            <h3 data-i18n="agents.panelTitle">dsh-bundle-qbuilder 插件</h3>
+            <p data-i18n="agents.panelDesc">连接 DeepSeek Harness 与 QUSEIT SKILLHUB 的插件，安装后即可在 DeepSeek Harness 上完成技能的提交、浏览与安装。</p>
+            <ul class="agents-points">
+              <li data-i18n="agents.p1">在 DeepSeek Harness 上安装使用</li>
+              <li data-i18n="agents.p2">提交技能并浏览机构技能库</li>
+              <li data-i18n="agents.p3">在包括 DeepSeek Harness 在内的桌面端智能体中安装</li>
             </ul>
-            <a class="aud-link" href="#" data-link="apply">
-              <span data-i18n="aud.org.link">申请机构开通</span>
-              <span class="arrow" aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <article class="aud-panel aud-author" data-reveal>
-            <p class="aud-tag" data-i18n="aud.author.tag">面向技能作者</p>
-            <h3 data-i18n="aud.author.title">把经验封装成技能</h3>
-            <ul class="aud-list">
-              <li data-i18n-html="aud.author.i1"><strong>一份 SKILL.md</strong> —— name 与 description 必填，triggers、category、version 按需填写。</li>
-              <li data-i18n-html="aud.author.i2"><strong>自动读取与提示</strong> —— 选包后自动解析清单并填入表单；外层文件夹与打包噪音自动处理，其余问题提示给审核员确认。</li>
-              <li data-i18n-html="aud.author.i3"><strong>审核意见直达</strong> —— 驳回带备注，修改后重新上传即覆盖当前版本、再次进入队列。</li>
-              <li data-i18n-html="aud.author.i4"><strong>版本严格递增</strong> —— 已发布版本发新版，版本号必须高于线上版本；发布内容为当前版本快照。</li>
-            </ul>
-            <a class="aud-link" href="docs.html">
-              <span data-i18n="aud.author.link">阅读提交指南</span>
-              <span class="arrow" aria-hidden="true">→</span>
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 包形态 -->
-    <section class="section" id="packages">
-      <div class="wrap">
-        <header class="sec-head" data-reveal>
-          <p class="eyebrow" data-i18n="pkg.eyebrow">包形态</p>
-          <h2 data-i18n="pkg.title">技能、插件，一个商店。</h2>
-          <p class="sec-desc" data-i18n="pkg.desc">除了技能包，商店也接收 DSH 插件与 QBuilder 扩展，统一登记、审核与分发。</p>
-        </header>
-
-        <div class="kind-list">
-          <div class="kind-row" data-reveal>
-            <div class="kind-head">
-              <span class="kind-glyph" aria-hidden="true">技</span>
-              <div>
-                <h3 data-i18n="pkg.1name">技能</h3>
-                <span class="kind-sub">SKILL.md</span>
-              </div>
-            </div>
-            <p class="kind-desc" data-i18n="pkg.1desc">以 SKILL.md 为核心的 zip 包，frontmatter 至少包含名称与简介，可附带参考文件与辅助脚本。单包不超过 50MB，解压后不超过 500MB。</p>
-            <div class="kind-tags">
-              <span class="tag">SKILL.md</span>
-              <span class="tag">.zip</span>
-            </div>
           </div>
-
-          <div class="kind-row" data-reveal>
-            <div class="kind-head">
-              <span class="kind-glyph" aria-hidden="true">插</span>
-              <div>
-                <h3 data-i18n="pkg.2name">DSH 插件</h3>
-                <span class="kind-sub">package.json · plugin.json</span>
-              </div>
-            </div>
-            <p class="kind-desc" data-i18n="pkg.2desc">以 .tgz 或 .zip 提交：package.json 声明 dsh.bundle 的组合包，或根目录 plugin.json（Agent Plugins 1.0）；包内可带 skills/ 子技能与 MCP 服务。</p>
-            <div class="kind-tags">
-              <span class="tag">.tgz / .zip</span>
-              <span class="tag">MCP</span>
-            </div>
-          </div>
-
-          <div class="kind-row" data-reveal>
-            <div class="kind-head">
-              <span class="kind-glyph" aria-hidden="true">扩</span>
-              <div>
-                <h3 data-i18n="pkg.3name">QBuilder 扩展</h3>
-                <span class="kind-sub">extension.json</span>
-              </div>
-            </div>
-            <p class="kind-desc" data-i18n="pkg.3desc">根目录含 extension.json 的 .zip 包，声明能力、权限、资源与可选 sidecar；上传时校验字段、资源路径与清单一致性。</p>
-            <div class="kind-tags">
-              <span class="tag">extension.json</span>
-              <span class="tag">.zip</span>
-            </div>
+          <div class="agents-panel-side">
+            <a class="btn btn-primary" href="https://github.com/quseit-ai/dsh-bundle-qbuilder" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="agents.btn">查看插件仓库</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <span class="agents-code mono">github.com/quseit-ai/dsh-bundle-qbuilder</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 底部 CTA -->
-    <section class="cta">
+    <!-- 开源与路线 -->
+    <section class="section build-section" id="build">
       <div class="wrap">
-        <div class="cta-panel" data-reveal>
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow" data-i18n="build.eyebrow">开源与路线</p>
+          <h2 data-i18n="build.title">源代码与开发过程公开。</h2>
+          <p class="sec-desc" data-i18n="build.desc">QUSEIT SKILLHUB 公开源代码、路线图、更新记录与关键设计决策，随开发进度同步更新。</p>
+        </header>
+        <div class="build-list">
+          <div class="build-row" data-reveal>
+            <h3 data-i18n="build.1t">源代码</h3>
+            <p data-i18n="build.1d">源代码托管在 GitHub，许可证、部署方式与更新记录见仓库。</p>
+            <a class="build-status build-link" href="https://github.com/quseit-ai/skillhub" target="_blank" rel="noopener noreferrer"><span data-i18n="build.1s">GitHub ↗</span></a>
+          </div>
+          <div class="build-row" data-reveal>
+            <h3 data-i18n="build.2t">构建过程</h3>
+            <p data-i18n="build.2d">路线图、版本更新与关键设计决策随开发进度公开，供评估与选型参考。</p>
+            <span class="build-status" data-i18n="build.2s">持续更新</span>
+          </div>
+          <div class="build-row" data-reveal>
+            <h3 data-i18n="build.3t">参与共建</h3>
+            <p data-i18n="build.3d">通过 GitHub 组织与仓库提交 issue、反馈问题或参与贡献。</p>
+            <a class="build-status build-link" href="https://github.com/QUSEIT" target="_blank" rel="noopener noreferrer">
+              <span>github.com/QUSEIT</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 获取与部署 -->
+    <section class="section get-section" id="get">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow" data-i18n="get.eyebrow">获取与部署</p>
+          <h2 data-i18n="get.title">提供三种获取方式。</h2>
+          <p class="sec-desc" data-i18n="get.desc">推荐从开源版开始自行部署；不具备自维护条件时，可选择 SaaS 托管版或私有定制版。</p>
+        </header>
+
+        <article class="get-primary" data-reveal>
           <div>
-            <p class="eyebrow" data-i18n="cta.eyebrow">开始使用</p>
-            <h2 data-i18n="cta.title">把下一项技能，放进商店。</h2>
-            <p data-i18n="cta.desc">机构开通、登录与桌面端下载入口将在这里接入。先读一遍提交规范，准备好你的第一个技能包。</p>
+            <p class="get-tag" data-i18n="get.oss.tag">开源版 · 自行部署</p>
+            <h3 data-i18n="get.oss.title">QUSEIT SKILLHUB 开源版</h3>
+            <p class="get-desc" data-i18n="get.oss.desc">基于开源仓库自行部署，一套实例服务一个团队或机构；包含管理员、审核员、成员三类角色与提交、审核、发布流程，不包含 SaaS 订阅管理与多机构流程。</p>
+            <ul class="get-points">
+              <li data-i18n="get.oss.p1">单实例单机构</li>
+              <li data-i18n="get.oss.p2">管理员、审核员、成员三类角色</li>
+              <li data-i18n="get.oss.p3">不含订阅管理与多机构流程</li>
+            </ul>
           </div>
-          <div class="cta-actions">
-            <a class="btn btn-primary" href="#" data-link="apply">
-              <span data-i18n="cta.primary">申请机构开通</span>
+          <div class="get-actions">
+            <a class="btn btn-primary" href="https://github.com/quseit-ai/skillhub" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="get.oss.btn">前往 GitHub 仓库</span><span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-on-dark" href="docs.html">
+              <span data-i18n="get.oss.guide">阅读部署与提交指南</span>
               <span class="arrow" aria-hidden="true">→</span>
             </a>
-            <a class="btn btn-ghost" href="docs.html">
-              <span data-i18n="cta.secondary">阅读提交指南</span>
-              <span class="arrow" aria-hidden="true">→</span>
-            </a>
+            <p class="get-note" data-i18n="get.oss.note">部署方式与许可证信息见仓库 README。</p>
           </div>
+        </article>
+
+        <div class="get-sub">
+          <article class="get-card" data-reveal>
+            <p class="get-tag" data-i18n="get.saas.tag">托管版 · 注册即用</p>
+            <h3 data-i18n="get.saas.title">QUSEIT 技能商店 SaaS</h3>
+            <p data-i18n="get.saas.desc">由 QUSEIT 托管运行，包含 SaaS 订阅管理与多机构流程。注册机构后获得专属机构域名，登录与成员注册入口位于该域名下。</p>
+            <a class="btn btn-primary" href="https://builder.quseit.cn/register-organization" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="get.saas.btn">注册机构</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <span class="get-url mono">builder.quseit.cn/register-organization</span>
+          </article>
+
+          <article class="get-card" data-reveal>
+            <p class="get-tag" data-i18n="get.custom.tag">定制版 · 统一管理</p>
+            <h3 data-i18n="get.custom.title">私有定制版</h3>
+            <p data-i18n="get.custom.desc">面向不想自己管理、但有大量企业技能资产需要沉淀与统一管理的机构，提供私有化部署与定制。</p>
+            <span class="get-contact-label" data-i18n="get.custom.label">联系邮箱</span>
+            <a class="btn btn-ghost" href="mailto:ceo@quseit.com">ceo@quseit.com</a>
+          </article>
         </div>
       </div>
     </section>
@@ -335,20 +333,22 @@
             <img src="assets/favicon.svg" alt="" width="28" height="28">
             <span class="brand-name" data-i18n="brand.name">QUSEIT 技能商店</span>
           </a>
-          <p data-i18n="footer.about">面向机构的多租户智能体技能平台。自建提交、审核发布、官方策展、桌面端安装。</p>
+          <p data-i18n="footer.about">面向团队与机构的开源智能体技能资产管理后端。可自行部署，现已支持 DeepSeek Harness。</p>
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer.colSite">站点</h4>
-          <a href="#capabilities" data-i18n="nav.capabilities">平台能力</a>
+          <a href="#capabilities" data-i18n="nav.capabilities">它能做什么</a>
           <a href="#flow" data-i18n="nav.flow">工作流</a>
-          <a href="#audiences" data-i18n="nav.audiences">适用角色</a>
-          <a href="docs.html" data-i18n="nav.guide">提交指南</a>
+          <a href="#agents" data-i18n="nav.agents">智能体适配</a>
+          <a href="#build" data-i18n="nav.build">开源与路线</a>
+          <a href="docs.html" data-i18n="nav.guide">指南</a>
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer.colEntry">入口</h4>
-          <a href="#" data-link="apply" data-i18n="common.requestAccess">申请开通</a>
-          <a href="#" data-link="login" data-i18n="footer.linkLogin">登录</a>
-          <a href="#" data-link="desktop" data-i18n="footer.linkDesktop">获取 AI+Dev Desktop</a>
+          <a href="#get" data-i18n="nav.get">获取与部署</a>
+          <a href="https://builder.quseit.cn/register-organization" target="_blank" rel="noopener noreferrer" data-i18n="get.saas.btn">注册机构</a>
+          <a href="mailto:ceo@quseit.com">ceo@quseit.com</a>
+          <a href="https://github.com/quseit-ai/skillhub" target="_blank" rel="noopener noreferrer" data-i18n="footer.linkGithub">开源仓库</a>
         </div>
       </div>
       <div class="footer-bottom">
