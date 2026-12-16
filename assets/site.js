@@ -25,7 +25,7 @@
       "common.copied": "已复制",
 
       "hero.eyebrow": "开源项目 · QUSEIT SKILLHUB",
-      "hero.title": "<span class=\"nb\">企业</span>&#8203;<span class=\"nb hl\">自主掌控</span>&#8203;<span class=\"nb\">的智能体技能市场</span>",
+      "hero.title": "<span class=\"nb\">企业</span>&#8203;<span class=\"nb hl\">自主掌控</span>&#8203;<span class=\"nb\">的智能体技能商店</span>",
       "hero.lead": "QUSEIT SKILLHUB（QUSEIT 技能商店）是开源的企业级智能体技能资产管理后端，用于集中管理团队的智能体技能；现已支持 <span class=\"hl\">DeepSeek Harness</span>，可部署为团队或机构自有的内部技能商店。",
       "hero.ctaPrimary": "获取与部署",
       "hero.ctaSecondary": "阅读部署与提交指南",
@@ -253,7 +253,7 @@
       "common.copied": "已複製",
 
       "hero.eyebrow": "開源專案 · QUSEIT SKILLHUB",
-      "hero.title": "<span class=\"nb\">企業</span>&#8203;<span class=\"nb hl\">自主掌控</span>&#8203;<span class=\"nb\">的智慧體技能市場</span>",
+      "hero.title": "<span class=\"nb\">企業</span>&#8203;<span class=\"nb hl\">自主掌控</span>&#8203;<span class=\"nb\">的智慧體技能商店</span>",
       "hero.lead": "QUSEIT SKILLHUB（QUSEIT 技能商店）是開源的企業級智慧體技能資產管理後端，用於集中管理團隊的智慧體技能；現已支援 <span class=\"hl\">DeepSeek Harness</span>，可部署為團隊或機構自有的內部技能商店。",
       "hero.ctaPrimary": "取得與部署",
       "hero.ctaSecondary": "閱讀部署與提交指南",
@@ -481,7 +481,7 @@
       "common.copied": "Copied",
 
       "hero.eyebrow": "Open source · QUSEIT SKILLHUB",
-      "hero.title": "The agent skill marketplace your enterprise <span class=\"hl\">owns and controls</span>.",
+      "hero.title": "The agent skill store your enterprise <span class=\"hl\">owns and controls</span>.",
       "hero.lead": "QUSEIT SkillHub (QUSEIT Skill Store) is an open-source, enterprise-grade backend for managing agent skill assets. It centralizes a team's agent skills and now supports <span class=\"hl\">DeepSeek Harness</span>, and can be deployed as a private internal skill store for a team or organization.",
       "hero.ctaPrimary": "Get & deploy",
       "hero.ctaSecondary": "Read the deployment & submission guide",
