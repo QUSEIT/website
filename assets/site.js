@@ -12,7 +12,7 @@
       "meta.docs.title": "部署与提交指南 · QUSEIT SKILLHUB",
       "meta.docs.desc": "QUSEIT SKILLHUB 的获取与部署方式，以及技能包从提交到审核发布每一步的规则与常见问题。",
 
-      "brand.name": "QUSEIT 技能商店",
+      "brand.name": "QUSEIT SKILLHUB",
       "nav.capabilities": "它能做什么",
       "nav.flow": "工作流",
       "nav.agents": "智能体适配",
@@ -240,7 +240,7 @@
       "meta.docs.title": "部署與提交指南 · QUSEIT SKILLHUB",
       "meta.docs.desc": "QUSEIT SKILLHUB 的取得與部署方式，以及技能包從提交到審核發布每一步的規則與常見問題。",
 
-      "brand.name": "QUSEIT 技能商店",
+      "brand.name": "QUSEIT SKILLHUB",
       "nav.capabilities": "它能做什麼",
       "nav.flow": "工作流",
       "nav.agents": "智慧體適配",
@@ -468,7 +468,7 @@
       "meta.docs.title": "Deployment & submission guide · QUSEIT SkillHub",
       "meta.docs.desc": "How to get and deploy QUSEIT SkillHub, plus the rules and common questions for every step from package to review and release.",
 
-      "brand.name": "QUSEIT SkillHub",
+      "brand.name": "QUSEIT SKILLHUB",
       "nav.capabilities": "What it does",
       "nav.flow": "Workflow",
       "nav.agents": "Agent support",
